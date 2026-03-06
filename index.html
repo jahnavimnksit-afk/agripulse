@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soil Suitability & Crop Recommendation Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>🌾 Soil Suitability & Crop Recommendation System</h1>
+      <p class="subtitle">AI-Powered Fertilizer Recommendations for Farmers</p>
+    </header>
+
+    <!-- Input Form -->
+    <section class="form-section">
+      <form id="crop-form">
+        <div class="form-group">
+          <label for="crop-select">📋 Select Target Crop:</label>
+          <select id="crop-select" name="crop" required>
+            <option value="">-- Choose a Crop --</option>
+            <option value="TOMATO">🍅 Tomato</option>
+            <option value="WHEAT">🌾 Wheat</option>
+            <option value="RICE">🍚 Rice</option>
+            <option value="MAIZE">🌽 Maize</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="csv-upload">📁 Upload Soil Data (.csv):</label>
+          <input type="file" id="csv-upload" accept=".csv" required>
+          <small class="help-text">Expected headers: soil_id, nitrogen, phosphorus, potassium, ph_level</small>
+        </div>
+
+        <button type="button" id="process-btn" class="btn-primary">🔍 Process & Analyze</button>
+      </form>
+    </section>
+
+    <!-- Dashboard Results -->
+    <section class="results-section" id="results-section" style="display: none;">
+      <h2>📊 Soil Analysis Results</h2>
+      <div id="dashboard"></div>
+    </section>
+
+    <!-- JSON Output (Mandatory Schema) -->
+    <section class="json-section" id="json-section" style="display: none;">
+      <h2>📋 JSON Output </h2>
+      <button type="button" class="btn-copy" id="copy-json-btn">📋 Copy JSON</button>
+      <pre id="json-output"></pre>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Soil Suitability System | Built for Sustainable Agriculture</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
