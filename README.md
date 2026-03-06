@@ -440,6 +440,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] Historical trend analysis
 - [ ] Integration with IoT soil sensors
 
----
+--
 
-**Built with ❤️ for sustainable agriculture**
+deployment on vercel - https://agripulse-beryl.vercel.app/
